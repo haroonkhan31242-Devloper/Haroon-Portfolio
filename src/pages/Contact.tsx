@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Mail, Briefcase, Github, Linkedin, Clock, Copy, Check, ArrowUpRight } from 'lucide-react';
+import { Mail, Github, Linkedin, Clock, Copy, Check, ArrowUpRight } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import { ContactForm } from '../components/ContactForm';
 import { SectionHeading } from '../components/motion/SectionHeading';
@@ -26,14 +26,6 @@ export const Contact: React.FC = () => {
   };
 
   const channels = [
-    {
-      href: PERSONAL_INFO.fiverr,
-      label: 'Freelance Orders',
-      title: 'Order on Fiverr',
-      meta: 'mrashid170',
-      Icon: Briefcase,
-      tone: 'text-emerald-300',
-    },
     {
       href: PERSONAL_INFO.github,
       label: 'Source Repositories',
@@ -143,7 +135,7 @@ export const Contact: React.FC = () => {
                 Open for Freelance &amp; Custom Projects
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                Prompt response times across email, Fiverr messaging, and LinkedIn. Available for both quick single-component tasks and
+                Prompt response times across email and LinkedIn. Available for both quick single-component tasks and
                 full-stack MERN builds.
               </p>
             </div>

@@ -10,7 +10,6 @@ import {
   ArrowUpRight,
   Github,
   Linkedin,
-  Briefcase,
   Mail,
   Code2,
   Server,
@@ -165,7 +164,6 @@ const TECH_FILTERS: { id: TechFilter; label: string }[] = [
 const HERO_SOCIALS = [
   { label: 'GitHub', href: PERSONAL_INFO.github, Icon: Github, external: true },
   { label: 'LinkedIn', href: PERSONAL_INFO.linkedin, Icon: Linkedin, external: true },
-  { label: 'Fiverr', href: PERSONAL_INFO.fiverr, Icon: Briefcase, external: true },
   { label: 'Email', href: `mailto:${PERSONAL_INFO.email}`, Icon: Mail, external: false },
 ];
 
@@ -518,10 +516,6 @@ export const Home: React.FC = () => {
                     <ArrowRight className="icon-shift h-4 w-4" />
                   </Link>
                 </Magnetic>
-                <a href={PERSONAL_INFO.fiverr} target="_blank" rel="noopener noreferrer" className="btn btn-fiverr">
-                  <Briefcase className="h-4 w-4" />
-                  <span>Hire on Fiverr</span>
-                </a>
               </div>
             </div>
           </div>

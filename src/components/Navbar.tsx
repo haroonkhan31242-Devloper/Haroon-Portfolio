@@ -252,13 +252,10 @@ export const Navbar: React.FC = () => {
               );
             })}
 
-            <div data-drawer-item className="mt-4 grid grid-cols-2 gap-2">
-              <Link to="/contact" onClick={closeMenu} className="btn btn-primary btn-sm">
+            <div data-drawer-item className="mt-4">
+              <Link to="/contact" onClick={closeMenu} className="btn btn-primary btn-sm w-full">
                 Hire Me
               </Link>
-              <a href={PERSONAL_INFO.fiverr} target="_blank" rel="noopener noreferrer" className="btn btn-fiverr btn-sm">
-                Fiverr
-              </a>
             </div>
 
             <div data-drawer-item className="mt-4 flex items-center justify-between border-t border-white/[0.08] px-1 pt-4 text-sm text-slate-400">

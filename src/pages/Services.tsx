@@ -16,9 +16,8 @@ import {
   ArrowRight,
   ArrowUpRight,
   Check,
-  Briefcase,
 } from 'lucide-react';
-import { SERVICES_LIST, PERSONAL_INFO } from '../data/portfolioData';
+import { SERVICES_LIST } from '../data/portfolioData';
 import { SectionHeading } from '../components/motion/SectionHeading';
 import { Magnetic } from '../components/motion/Magnetic';
 import { useReveal } from '../utils/gsapAnimations';
@@ -95,7 +94,7 @@ export const Services: React.FC = () => {
                 Full-Stack MERN &amp; <span className="serif-accent text-accent">frontend</span> services
               </>
             }
-            description="Tailored engineering solutions for freelance clients, Fiverr customers, startups, and growing businesses looking to build, fix, or scale their web applications."
+            description="Tailored engineering solutions for freelance clients, startups, and growing businesses looking to build, fix, or scale their web applications."
           />
         </div>
       </section>
@@ -172,7 +171,7 @@ export const Services: React.FC = () => {
 
           <div data-reveal="up" className="card mt-16 flex flex-col items-start justify-between gap-6 p-7 sm:p-9 md:flex-row md:items-center">
             <p className="max-w-xl text-[15px] text-slate-300">
-              Need a custom package or quick bug fix? Contact directly or place an order on Fiverr.
+              Need a custom package or quick bug fix? Get in touch directly for a quote.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <Magnetic>
@@ -181,10 +180,6 @@ export const Services: React.FC = () => {
                   <ArrowRight className="icon-shift h-3.5 w-3.5" />
                 </Link>
               </Magnetic>
-              <a href={PERSONAL_INFO.fiverr} target="_blank" rel="noopener noreferrer" className="btn btn-fiverr btn-sm">
-                <Briefcase className="h-3.5 w-3.5" />
-                <span>Fiverr Gig</span>
-              </a>
             </div>
           </div>
         </div>

@@ -58,11 +58,10 @@ export const PERSONAL_INFO = {
   email: 'haroonkhan31242@gmail.com',
   github: 'https://github.com/haroonkhan31242-Devloper',
   linkedin: 'https://www.linkedin.com/in/haroon-khan-62478b445/',
-  fiverr: 'https://www.fiverr.com/sellers/mrashid170/',
   location: 'Available Globally (Remote / Freelance)',
   heroIntro: 'I build modern, responsive, and user-friendly web applications using React, JavaScript, Node.js, Express.js, MongoDB, Tailwind CSS, HTML, and CSS.',
   contactCta: 'Have a project in mind? Let’s build something useful, modern, and professional together.',
-  availability: 'Available for freelance projects, Fiverr orders & full-time roles',
+  availability: 'Available for freelance projects & full-time roles',
 };
 
 /**

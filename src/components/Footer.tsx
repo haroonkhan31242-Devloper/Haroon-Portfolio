@@ -5,7 +5,7 @@
 
 import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Github, Linkedin, Briefcase, Mail, ArrowUpRight, ArrowUp, MapPin } from 'lucide-react';
+import { Github, Linkedin, Mail, ArrowUpRight, ArrowUp, MapPin } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import { useReveal } from '../utils/gsapAnimations';
 
@@ -38,7 +38,6 @@ export const Footer: React.FC = () => {
   const socials = [
     { href: PERSONAL_INFO.github, label: 'GitHub Profile', Icon: Github, external: true },
     { href: PERSONAL_INFO.linkedin, label: 'LinkedIn Profile', Icon: Linkedin, external: true },
-    { href: PERSONAL_INFO.fiverr, label: 'Fiverr Profile', Icon: Briefcase, external: true },
     { href: `mailto:${PERSONAL_INFO.email}`, label: 'Send an email', Icon: Mail, external: false },
   ];
 
@@ -68,10 +67,6 @@ export const Footer: React.FC = () => {
               <span>Start a project</span>
               <ArrowUpRight className="icon-lift h-4 w-4" aria-hidden="true" />
             </Link>
-            <a href={PERSONAL_INFO.fiverr} target="_blank" rel="noopener noreferrer" className="btn btn-fiverr">
-              <Briefcase className="h-4 w-4" aria-hidden="true" />
-              <span>Hire on Fiverr</span>
-            </a>
           </div>
         </div>
 
@@ -141,11 +136,6 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 lg:col-start-11">
             <h2 className="font-mono text-[11px] tracking-[0.2em] text-slate-500 uppercase">Connect</h2>
             <ul className="mt-5 space-y-1.5">
-              <li>
-                <a href={PERSONAL_INFO.fiverr} target="_blank" rel="noopener noreferrer" className="footer-link font-medium !text-emerald-300 hover:!text-emerald-200">
-                  Order on Fiverr <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </a>
-              </li>
               <li>
                 <a href={PERSONAL_INFO.github} target="_blank" rel="noopener noreferrer" className="footer-link">
                   GitHub <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />

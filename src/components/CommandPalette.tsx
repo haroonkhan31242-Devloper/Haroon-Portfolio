@@ -97,7 +97,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({ isOpen, onClose 
       {
         id: 'page-contact',
         title: 'Contact & Hire',
-        subtitle: 'Reach out for freelance inquiries, Fiverr gigs, and custom projects',
+        subtitle: 'Reach out for freelance inquiries and custom projects',
         category: 'Page',
         url: '/contact',
         icon: <CornerDownLeft className="w-4 h-4 text-cyan-400" />,

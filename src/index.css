@@ -339,16 +339,6 @@ html.theme-switching *::after {
     color: var(--heading);
     background: var(--surface-2);
   }
-  .btn-fiverr {
-    @apply text-emerald-300;
-    background: color-mix(in oklab, var(--color-emerald-500) 9%, transparent);
-    border: 1px solid color-mix(in oklab, var(--color-emerald-500) 32%, transparent);
-  }
-  .btn-fiverr:hover {
-    @apply text-emerald-200;
-    background: color-mix(in oklab, var(--color-emerald-500) 15%, transparent);
-    border-color: color-mix(in oklab, var(--color-emerald-500) 50%, transparent);
-  }
 
   /* Chips & badges */
   .chip {
